@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Not logged in"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:background="@drawable/bg_rounded"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Authentication Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔐 AUTHENTICATION"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:padding="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_edittext" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_edittext" />
+
+        <Button
+            android:id="@+id/btnSignUp"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Sign Up" />
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Login" />
+
+        <Button
+            android:id="@+id/btnGoogleSignIn"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Sign in with Google" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Logout"
+            android:enabled="false" />
+
+        <!-- Database Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💾 DATABASE"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etMessage"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Enter message"
+            android:inputType="textMultiLine"
+            android:padding="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_edittext" />
+
+        <Button
+            android:id="@+id/btnAddFirestore"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Add to Firestore"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btnAddRealtimeDb"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Add to Realtime DB"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btnGetData"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Get Data from Firestore" />
+
+        <!-- Features Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚀 FEATURES"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSendNotification"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Get FCM Token (Cloud Messaging)" />
+
+        <Button
+            android:id="@+id/btnLogEvent"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Log Event (Analytics)" />
+
+        <Button
+            android:id="@+id/btnCrashApp"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Test Crashlytics (Force Crash)" />
+
+    </LinearLayout>
+
+</ScrollView>
